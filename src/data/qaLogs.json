@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-11-30T05:01:50.991Z",
+  "lastRun": "2026-12-01T12:56:36.238Z",
   "feedStats": {
     "total": 77,
     "success": 23,
@@ -87,11 +87,7 @@
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C0FCAFCCF2700000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
-      },
-      {
-        "name": "Israel Innovation Authority",
-        "error": "Status code 403"
+        "error": "write EPROTO C0FCDC4C827A0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
@@ -151,11 +147,15 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C0FCAFCCF2700000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C0FCDC4C827A0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
         "error": "Feed not recognized as RSS 1 or 2."
+      },
+      {
+        "name": "Qrypt",
+        "error": "Status code 403"
       },
       {
         "name": "Harvard Quantum",
@@ -222,7 +222,7 @@
         "error": "Client network socket disconnected before secure TLS connection was established"
       }
     ],
-    "duplicatesRemoved": 232
+    "duplicatesRemoved": 215
   },
   "dbSize": 10000
 }
