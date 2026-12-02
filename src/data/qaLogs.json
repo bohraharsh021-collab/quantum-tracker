@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-01T12:56:36.238Z",
+  "lastRun": "2026-12-02T19:05:38.935Z",
   "feedStats": {
     "total": 77,
     "success": 23,
@@ -83,11 +83,11 @@
       },
       {
         "name": "Singapore A*STAR",
-        "error": "Unable to parse XML."
+        "error": "Status code 404"
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C0FCDC4C827A0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C0CC515F8F720000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
@@ -127,7 +127,7 @@
       },
       {
         "name": "Alice & Bob",
-        "error": "socket hang up"
+        "error": "Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
       },
       {
         "name": "Q-CTRL",
@@ -147,7 +147,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C0FCDC4C827A0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C0CC515F8F720000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -191,7 +191,7 @@
       },
       {
         "name": "NUS CQT",
-        "error": "Invalid character in entity name\nLine: 154\nColumn: 43\nChar: ="
+        "error": "Unexpected close tag\nLine: 6\nColumn: 14\nChar: >"
       },
       {
         "name": "University of Sydney",
@@ -219,7 +219,7 @@
       },
       {
         "name": "Quantum Computing News",
-        "error": "Client network socket disconnected before secure TLS connection was established"
+        "error": "read ECONNRESET"
       }
     ],
     "duplicatesRemoved": 215
