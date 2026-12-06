@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-05T05:07:31.624Z",
+  "lastRun": "2026-12-06T04:47:53.736Z",
   "feedStats": {
     "total": 77,
     "success": 22,
@@ -67,7 +67,7 @@
       },
       {
         "name": "Germany BMBF",
-        "error": "read ECONNRESET"
+        "error": "Status code 403"
       },
       {
         "name": "Japan RIKEN",
@@ -87,7 +87,7 @@
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C09C2C5C387C0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C09C32E11F780000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
@@ -127,7 +127,7 @@
       },
       {
         "name": "Alice & Bob",
-        "error": "socket hang up"
+        "error": "Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
       },
       {
         "name": "Q-CTRL",
@@ -147,7 +147,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C09C2C5C387C0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C09C32E11F780000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -226,7 +226,7 @@
         "error": "Client network socket disconnected before secure TLS connection was established"
       }
     ],
-    "duplicatesRemoved": 230
+    "duplicatesRemoved": 228
   },
   "dbSize": 10000
 }
