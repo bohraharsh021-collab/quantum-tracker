@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-06T04:47:53.736Z",
+  "lastRun": "2026-12-07T05:06:39.734Z",
   "feedStats": {
     "total": 77,
-    "success": 22,
-    "failed": 55,
+    "success": 21,
+    "failed": 56,
     "failedFeedsList": [
       {
         "name": "India PIB Feed",
@@ -83,11 +83,11 @@
       },
       {
         "name": "Singapore A*STAR",
-        "error": "Unable to parse XML."
+        "error": "Status code 404"
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C09C32E11F780000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C05CAF3F4A720000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
@@ -147,7 +147,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C09C32E11F780000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C05CAF3F4A720000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -182,6 +182,10 @@
         "error": "Status code 404"
       },
       {
+        "name": "QuTech",
+        "error": "certificate has expired"
+      },
+      {
         "name": "TIFR Mumbai",
         "error": "Status code 404"
       },
@@ -191,7 +195,7 @@
       },
       {
         "name": "NUS CQT",
-        "error": "Invalid character in entity name\nLine: 154\nColumn: 43\nChar: ="
+        "error": "Unexpected close tag\nLine: 6\nColumn: 14\nChar: >"
       },
       {
         "name": "University of Sydney",
@@ -226,7 +230,7 @@
         "error": "Client network socket disconnected before secure TLS connection was established"
       }
     ],
-    "duplicatesRemoved": 228
+    "duplicatesRemoved": 233
   },
   "dbSize": 10000
 }
