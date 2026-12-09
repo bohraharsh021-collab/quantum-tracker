@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-08T08:59:23.133Z",
+  "lastRun": "2026-12-09T08:29:51.180Z",
   "feedStats": {
     "total": 77,
     "success": 22,
@@ -79,7 +79,7 @@
       },
       {
         "name": "Australia CSIRO",
-        "error": "Status code 404"
+        "error": "Status code 403"
       },
       {
         "name": "Singapore A*STAR",
@@ -87,7 +87,7 @@
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C00CAFB0357B0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C01C7DE9EC7E0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
@@ -147,7 +147,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C00CAFB0357B0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C01C7DE9EC7E0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -226,7 +226,7 @@
         "error": "Client network socket disconnected before secure TLS connection was established"
       }
     ],
-    "duplicatesRemoved": 221
+    "duplicatesRemoved": 216
   },
   "dbSize": 10000
 }
