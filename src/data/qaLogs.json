@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-11T12:45:33.510Z",
+  "lastRun": "2026-12-12T12:56:12.081Z",
   "feedStats": {
     "total": 77,
-    "success": 22,
-    "failed": 55,
+    "success": 23,
+    "failed": 54,
     "failedFeedsList": [
       {
         "name": "India PIB Feed",
@@ -87,7 +87,7 @@
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C03CCDAC22730000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C0EC951151720000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
@@ -147,7 +147,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C03CCDAC22730000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C0EC951151720000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -214,19 +214,15 @@
         "error": "Status code 404"
       },
       {
-        "name": "ArXiv Quant-Ph",
-        "error": "Status code 403"
-      },
-      {
         "name": "HPC Wire Quantum",
         "error": "Status code 403"
       },
       {
         "name": "Quantum Computing News",
-        "error": "Client network socket disconnected before secure TLS connection was established"
+        "error": "read ECONNRESET"
       }
     ],
-    "duplicatesRemoved": 222
+    "duplicatesRemoved": 240
   },
   "dbSize": 10000
 }
