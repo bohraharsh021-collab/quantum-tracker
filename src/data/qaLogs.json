@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-13T10:44:36.898Z",
+  "lastRun": "2026-12-14T11:30:38.577Z",
   "feedStats": {
     "total": 77,
-    "success": 22,
-    "failed": 55,
+    "success": 23,
+    "failed": 54,
     "failedFeedsList": [
       {
         "name": "India PIB Feed",
@@ -87,7 +87,7 @@
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C03CEB2041750000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C0CCAD1A8C720000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
@@ -127,7 +127,7 @@
       },
       {
         "name": "Alice & Bob",
-        "error": "socket hang up"
+        "error": "Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
       },
       {
         "name": "Q-CTRL",
@@ -147,7 +147,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C03CEB2041750000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C0CCAD1A8C720000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -214,19 +214,15 @@
         "error": "Status code 404"
       },
       {
-        "name": "ArXiv Quant-Ph",
-        "error": "Status code 403"
-      },
-      {
         "name": "HPC Wire Quantum",
         "error": "Status code 403"
       },
       {
         "name": "Quantum Computing News",
-        "error": "read ECONNRESET"
+        "error": "Client network socket disconnected before secure TLS connection was established"
       }
     ],
-    "duplicatesRemoved": 248
+    "duplicatesRemoved": 267
   },
   "dbSize": 10000
 }
