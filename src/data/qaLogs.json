@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-16T10:34:34.633Z",
+  "lastRun": "2026-12-17T03:53:28.804Z",
   "feedStats": {
     "total": 77,
     "success": 22,
@@ -39,7 +39,7 @@
       },
       {
         "name": "Rigetti Blog Feed",
-        "error": "Status code 404"
+        "error": "Status code 503"
       },
       {
         "name": "D-Wave Press Releases Feed",
@@ -87,11 +87,11 @@
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C0DC4FC79D760000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C0DCF1D5C3780000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
-        "error": "Request timed out after 60000ms"
+        "error": "Status code 404"
       },
       {
         "name": "India MeitY",
@@ -147,7 +147,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C0DC4FC79D760000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C0DCF1D5C3780000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -179,7 +179,7 @@
       },
       {
         "name": "EPFL Quantum",
-        "error": "Status code 404"
+        "error": "Status code 504"
       },
       {
         "name": "TIFR Mumbai",
@@ -223,10 +223,10 @@
       },
       {
         "name": "Quantum Computing News",
-        "error": "Client network socket disconnected before secure TLS connection was established"
+        "error": "read ECONNRESET"
       }
     ],
-    "duplicatesRemoved": 240
+    "duplicatesRemoved": 235
   },
   "dbSize": 10000
 }
