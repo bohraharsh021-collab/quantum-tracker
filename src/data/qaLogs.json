@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-17T03:53:28.804Z",
+  "lastRun": "2026-12-18T03:10:10.976Z",
   "feedStats": {
     "total": 77,
-    "success": 22,
-    "failed": 55,
+    "success": 23,
+    "failed": 54,
     "failedFeedsList": [
       {
         "name": "India PIB Feed",
@@ -39,7 +39,7 @@
       },
       {
         "name": "Rigetti Blog Feed",
-        "error": "Status code 503"
+        "error": "Status code 404"
       },
       {
         "name": "D-Wave Press Releases Feed",
@@ -87,7 +87,7 @@
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C0DCF1D5C3780000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C03CEEEDFE7E0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
@@ -147,7 +147,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C0DCF1D5C3780000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C03CEEEDFE7E0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -167,7 +167,7 @@
       },
       {
         "name": "Oxford Physics",
-        "error": "Status code 404"
+        "error": "Request timed out after 60000ms"
       },
       {
         "name": "Cambridge Cavendish",
@@ -179,7 +179,7 @@
       },
       {
         "name": "EPFL Quantum",
-        "error": "Status code 504"
+        "error": "Status code 404"
       },
       {
         "name": "TIFR Mumbai",
@@ -214,19 +214,15 @@
         "error": "Status code 404"
       },
       {
-        "name": "ArXiv Quant-Ph",
-        "error": "Status code 403"
-      },
-      {
         "name": "HPC Wire Quantum",
         "error": "Status code 403"
       },
       {
         "name": "Quantum Computing News",
-        "error": "read ECONNRESET"
+        "error": "Client network socket disconnected before secure TLS connection was established"
       }
     ],
-    "duplicatesRemoved": 235
+    "duplicatesRemoved": 254
   },
   "dbSize": 10000
 }
