@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-19T03:04:08.258Z",
+  "lastRun": "2026-12-20T02:49:03.735Z",
   "feedStats": {
     "total": 77,
-    "success": 21,
-    "failed": 56,
+    "success": 22,
+    "failed": 55,
     "failedFeedsList": [
       {
         "name": "India PIB Feed",
@@ -70,10 +70,6 @@
         "error": "Status code 403"
       },
       {
-        "name": "France CNRS",
-        "error": "Request timed out after 60000ms"
-      },
-      {
         "name": "Japan RIKEN",
         "error": "Status code 404"
       },
@@ -87,15 +83,15 @@
       },
       {
         "name": "Singapore A*STAR",
-        "error": "Status code 404"
+        "error": "Unable to parse XML."
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C0CCD3EE767F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C0ACB7B2787F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "South Korea MSIT",
-        "error": "Request timed out after 60000ms"
+        "error": "Status code 404"
       },
       {
         "name": "India MeitY",
@@ -131,7 +127,7 @@
       },
       {
         "name": "Alice & Bob",
-        "error": "Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+        "error": "socket hang up"
       },
       {
         "name": "Q-CTRL",
@@ -151,7 +147,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C0CCD3EE767F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C0ACB7B2787F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -171,7 +167,7 @@
       },
       {
         "name": "Oxford Physics",
-        "error": "Status code 404"
+        "error": "Request timed out after 60000ms"
       },
       {
         "name": "Cambridge Cavendish",
@@ -195,7 +191,7 @@
       },
       {
         "name": "NUS CQT",
-        "error": "Unexpected close tag\nLine: 6\nColumn: 14\nChar: >"
+        "error": "Invalid character in entity name\nLine: 154\nColumn: 43\nChar: ="
       },
       {
         "name": "University of Sydney",
@@ -230,7 +226,7 @@
         "error": "Client network socket disconnected before secure TLS connection was established"
       }
     ],
-    "duplicatesRemoved": 223
+    "duplicatesRemoved": 243
   },
   "dbSize": 10000
 }
