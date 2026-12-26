@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-25T03:49:32.333Z",
+  "lastRun": "2026-12-26T03:47:20.131Z",
   "feedStats": {
     "total": 77,
-    "success": 22,
-    "failed": 55,
+    "success": 20,
+    "failed": 57,
     "failedFeedsList": [
       {
         "name": "India PIB Feed",
@@ -58,6 +58,10 @@
         "error": "Status code 404"
       },
       {
+        "name": "Nature npj QI Feed",
+        "error": "Status code 503"
+      },
+      {
         "name": "USA White House OSTP",
         "error": "Status code 404"
       },
@@ -87,7 +91,7 @@
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C0ACCE21417F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C08C0EC0887F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "Israel Innovation Authority",
@@ -151,7 +155,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C0ACCE21417F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C08C0EC0887F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -218,6 +222,10 @@
         "error": "Status code 404"
       },
       {
+        "name": "Nature Physics",
+        "error": "Status code 503"
+      },
+      {
         "name": "HPC Wire Quantum",
         "error": "Status code 403"
       },
@@ -226,7 +234,7 @@
         "error": "Client network socket disconnected before secure TLS connection was established"
       }
     ],
-    "duplicatesRemoved": 251
+    "duplicatesRemoved": 240
   },
   "dbSize": 10000
 }
