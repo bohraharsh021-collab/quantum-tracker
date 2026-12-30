@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-29T05:16:56.038Z",
+  "lastRun": "2026-12-30T04:05:04.977Z",
   "feedStats": {
     "total": 77,
-    "success": 20,
-    "failed": 57,
+    "success": 22,
+    "failed": 55,
     "failedFeedsList": [
       {
         "name": "India PIB Feed",
@@ -58,10 +58,6 @@
         "error": "Status code 404"
       },
       {
-        "name": "Nature npj QI Feed",
-        "error": "Status code 503"
-      },
-      {
         "name": "USA White House OSTP",
         "error": "Status code 404"
       },
@@ -87,11 +83,11 @@
       },
       {
         "name": "Singapore A*STAR",
-        "error": "Status code 404"
+        "error": "Unable to parse XML."
       },
       {
         "name": "Netherlands Quantum Delta",
-        "error": "write EPROTO C02CD247E37F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
+        "error": "write EPROTO C05CECE4217F0000:error:0A000458:SSL routines:ssl3_read_bytes:tlsv1 unrecognized name:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 112\n"
       },
       {
         "name": "Israel Innovation Authority",
@@ -99,7 +95,7 @@
       },
       {
         "name": "South Korea MSIT",
-        "error": "Request timed out after 60000ms"
+        "error": "Status code 404"
       },
       {
         "name": "India MeitY",
@@ -135,7 +131,7 @@
       },
       {
         "name": "Alice & Bob",
-        "error": "Invalid character in entity name\nLine: 0\nColumn: 120\nChar: ="
+        "error": "socket hang up"
       },
       {
         "name": "Q-CTRL",
@@ -155,7 +151,7 @@
       },
       {
         "name": "Zapata AI",
-        "error": "write EPROTO C02CD247E37F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
+        "error": "write EPROTO C05CECE4217F0000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:1601:SSL alert number 40\n"
       },
       {
         "name": "Anyon Systems",
@@ -199,7 +195,7 @@
       },
       {
         "name": "NUS CQT",
-        "error": "Unexpected close tag\nLine: 6\nColumn: 14\nChar: >"
+        "error": "Invalid character in entity name\nLine: 154\nColumn: 43\nChar: ="
       },
       {
         "name": "University of Sydney",
@@ -222,19 +218,15 @@
         "error": "Status code 404"
       },
       {
-        "name": "Nature Physics",
-        "error": "Status code 503"
-      },
-      {
         "name": "HPC Wire Quantum",
         "error": "Status code 403"
       },
       {
         "name": "Quantum Computing News",
-        "error": "Client network socket disconnected before secure TLS connection was established"
+        "error": "read ECONNRESET"
       }
     ],
-    "duplicatesRemoved": 232
+    "duplicatesRemoved": 250
   },
   "dbSize": 10000
 }
