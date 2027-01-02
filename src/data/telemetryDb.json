@@ -1,5 +1,30 @@
 [
   {
+    "uuid": "f1c0ba63-7050-418f-9b56-aa0be726c7c9",
+    "title": "It has begun.",
+    "summary": "The Quantum Dragon has set one and only one resolution for this new year: to begin a publication roadmap inspired by IBM Quantum. The inaugural roadmap is to publish The Quantum Dragon on Fridays, IQT Sunday Edition on Sundays, The Post-Qua...",
+    "source": "Inside Quantum Tech",
+    "rssFeed": "https://www.insidequantumtechnology.com/feed/",
+    "category": "industry",
+    "country": "United States of America",
+    "organization": "IBM",
+    "organizationType": "Corporation",
+    "technology": "Hardware Platforms",
+    "processor": "None",
+    "qubitMethod": "Other",
+    "application": "General Quantum",
+    "procurement": false,
+    "funding": false,
+    "partnership": false,
+    "pubDate": "2027-01-01T12:00:57.000Z",
+    "tags": [
+      "quantum",
+      "united states of america",
+      "hardware platforms"
+    ],
+    "url": "https://www.insidequantumtechnology.com/news-archive/it-has-begun/"
+  },
+  {
     "uuid": "ad8c88a4-de98-4f7a-935f-57c901a9c7d0",
     "title": "Notice: Life Sciences Healthcare Goals",
     "summary": "The Healthcare Goals programme brings together industry, academia, the third sector and the NHS to tackle healthcare challenges such as dementia, cancer, mental health, obesity and addiction....",
@@ -650,6 +675,31 @@
     "url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/"
   },
   {
+    "uuid": "25fe6b43-f045-4247-9060-2df10785c618",
+    "title": "Kinetically induced bound states in a frustrated Rydberg tweezer array",
+    "summary": "...",
+    "source": "Nature Physics",
+    "rssFeed": "https://www.nature.com/nphys.rss",
+    "category": "academic",
+    "country": "Global",
+    "organization": "Nature",
+    "organizationType": "Startup",
+    "technology": "Neutral Atom",
+    "processor": "None",
+    "qubitMethod": "Neutral Atoms / Rydberg Arrays",
+    "application": "General Quantum",
+    "procurement": false,
+    "funding": false,
+    "partnership": false,
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "tags": [
+      "quantum",
+      "global",
+      "neutral atom"
+    ],
+    "url": "https://www.nature.com/articles/s41567-026-03494-y"
+  },
+  {
     "uuid": "41ee6fcd-d00c-4cb6-8235-54bb529597d2",
     "title": "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem",
     "summary": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million). Construction of the Jerusalem facility is scheduled for completion toward the end of 2027, with the objec...",
@@ -873,6 +923,56 @@
       "hardware platforms"
     ],
     "url": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/"
+  },
+  {
+    "uuid": "266cf56e-9b1e-4cab-b0f3-bd4254497c21",
+    "title": "Probing disorder-driven topological phase transitions using chiral edge modes",
+    "summary": "...",
+    "source": "Nature Physics",
+    "rssFeed": "https://www.nature.com/nphys.rss",
+    "category": "academic",
+    "country": "Global",
+    "organization": "Nature",
+    "organizationType": "Startup",
+    "technology": "Topological",
+    "processor": "None",
+    "qubitMethod": "Topological Qubits",
+    "application": "General Quantum",
+    "procurement": true,
+    "funding": false,
+    "partnership": false,
+    "pubDate": "2026-12-28T00:00:00.000Z",
+    "tags": [
+      "quantum",
+      "global",
+      "topological"
+    ],
+    "url": "https://www.nature.com/articles/s41567-026-03540-9"
+  },
+  {
+    "uuid": "a94c3f2e-d2b7-4e55-8e1e-d780a38d584f",
+    "title": "Exciton-polaron Umklapp scattering in Wigner crystals",
+    "summary": "...",
+    "source": "Nature Physics",
+    "rssFeed": "https://www.nature.com/nphys.rss",
+    "category": "academic",
+    "country": "Global",
+    "organization": "Nature",
+    "organizationType": "Startup",
+    "technology": "Hardware Platforms",
+    "processor": "None",
+    "qubitMethod": "Other",
+    "application": "General Quantum",
+    "procurement": false,
+    "funding": false,
+    "partnership": false,
+    "pubDate": "2026-12-28T00:00:00.000Z",
+    "tags": [
+      "quantum",
+      "global",
+      "hardware platforms"
+    ],
+    "url": "https://www.nature.com/articles/s41567-026-03534-7"
   },
   {
     "uuid": "c162e51d-db37-4250-9e83-cd19b04104c9",
@@ -249898,105 +249998,5 @@
       "hardware platforms"
     ],
     "url": "https://quantumcomputingreport.com/davidson-and-strangeworks-partner-on-hybrid-quantum-defense-optimization/"
-  },
-  {
-    "uuid": "4c96a49f-faf4-4087-94b3-2d9abaae706a",
-    "title": "BLOQ Quantum Partners with Srirama Engineering College to Drive Quantum Education in Andhra Pradesh",
-    "summary": "Kerala-based quantum technology developer BLOQ Quantum Pvt Ltd has signed a Memorandum of Understanding (MoU) with Srirama Engineering College (Sree Rama Engineering College) in Tirupati, Andhra Pradesh. The partnership marks the first dedi...",
-    "source": "Quantum Computing Report Feed",
-    "rssFeed": "https://quantumcomputingreport.com/feed/",
-    "category": "industry",
-    "country": "Global",
-    "organization": "QCR",
-    "organizationType": "Startup",
-    "technology": "Hardware Platforms",
-    "processor": "None",
-    "qubitMethod": "Other",
-    "application": "General Quantum",
-    "procurement": false,
-    "funding": false,
-    "partnership": true,
-    "pubDate": "2026-08-12T19:03:33.000Z",
-    "tags": [
-      "quantum",
-      "global",
-      "hardware platforms"
-    ],
-    "url": "https://quantumcomputingreport.com/bloq-quantum-partners-with-srirama-engineering-college-to-drive-quantum-education-in-andhra-pradesh/"
-  },
-  {
-    "uuid": "7c869606-70fd-4ffe-ab7c-0476ca712f78",
-    "title": "D-Wave Awarded NRC Funding to Advance Commercial Annealing Algorithms and Software",
-    "summary": "Quantum computing provider D-Wave Quantum Inc. (NASDAQ: QBTS) has been awarded up to CAD $300,000 ($299,025) in funding from the National Research Council of Canada’s (NRC) Applied Quantum Computing Challenge program. Conducted at D-Wave’s ...",
-    "source": "Quantum Computing Report Feed",
-    "rssFeed": "https://quantumcomputingreport.com/feed/",
-    "category": "industry",
-    "country": "Canada",
-    "organization": "D-Wave Systems",
-    "organizationType": "Corporation",
-    "technology": "Quantum Annealing",
-    "processor": "None",
-    "qubitMethod": "Quantum Annealing",
-    "application": "General Quantum",
-    "procurement": true,
-    "funding": true,
-    "partnership": false,
-    "pubDate": "2026-08-12T18:57:51.000Z",
-    "tags": [
-      "quantum",
-      "canada",
-      "quantum annealing"
-    ],
-    "url": "https://quantumcomputingreport.com/d-wave-awarded-nrc-funding-to-advance-commercial-annealing-algorithms-and-software/"
-  },
-  {
-    "uuid": "cfccab3a-c6eb-47a0-890d-cbdaa6e9b51c",
-    "title": "Saab, Aquark Technologies, and Royal Navy Complete World-First Quantum Timing Radar Trial",
-    "summary": "Saab UK, quantum timing startup Aquark Technologies, and the Royal Navy’s Disruptive Capabilities and Technologies Office (DCTO) have successfully completed a defense field trial integrating cold-atom quantum clocks with operational militar...",
-    "source": "Quantum Computing Report Feed",
-    "rssFeed": "https://quantumcomputingreport.com/feed/",
-    "category": "industry",
-    "country": "United Kingdom",
-    "organization": "QCR",
-    "organizationType": "Startup",
-    "technology": "Hardware Platforms",
-    "processor": "None",
-    "qubitMethod": "Other",
-    "application": "General Quantum",
-    "procurement": false,
-    "funding": false,
-    "partnership": false,
-    "pubDate": "2026-08-12T18:23:30.000Z",
-    "tags": [
-      "quantum",
-      "united kingdom",
-      "hardware platforms"
-    ],
-    "url": "https://quantumcomputingreport.com/saab-aquark-technologies-and-royal-navy-complete-world-first-quantum-timing-radar-trial/"
-  },
-  {
-    "uuid": "3d3886e8-1dcb-4b3d-a7bb-b56381632493",
-    "title": "Alice & Bob Joins €4.6M MSCA-Backed QuBriC Doctoral Network for Quantum Error Correction",
-    "summary": "Cat-qubit hardware developer Alice & Bob has joined QuBriC (Bridging Quantum and Classical Error Correction for Scalable Fault-tolerant Quantum Computing), Europe's first Marie Skłodowska-Curie Actions (MSCA) Doctoral Network dedicated enti...",
-    "source": "Quantum Computing Report Feed",
-    "rssFeed": "https://quantumcomputingreport.com/feed/",
-    "category": "industry",
-    "country": "Global",
-    "organization": "Alice & Bob",
-    "organizationType": "Startup",
-    "technology": "Superconducting",
-    "processor": "None",
-    "qubitMethod": "Superconducting Transmons",
-    "application": "General Quantum",
-    "procurement": false,
-    "funding": false,
-    "partnership": false,
-    "pubDate": "2026-08-12T18:04:26.000Z",
-    "tags": [
-      "quantum",
-      "global",
-      "superconducting"
-    ],
-    "url": "https://quantumcomputingreport.com/alice-bob-joins-e4-6m-msca-backed-qubric-doctoral-network-for-quantum-error-correction/"
   }
 ]
